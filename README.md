@@ -1,4 +1,4 @@
-# COMP9517 - Project - Read Me
+# Read Me
 
 This project is set up into 5 directories
 
